@@ -8,14 +8,14 @@ Lofka = **Lo**gger + Ka**fka**
 
 其架构设计，日志数据规范和参见[Wiki](https://github.com/TsingJyujing/lofka/wiki)
 
-其设计思路最早来源于[RobertStewart/log4mongo-java](https://github.com/RobertStewart/log4mongo-java)，后来本人在其基础上做了一版[ShinonomeLaboratory/log4mongo-java](https://github.com/ShinonomeLaboratory/log4mongo-java)。
-
-最早做这个的动机是希望使用MongoDB存储非结构化文档和TTL（过期删除）的特性做日志持久化。
-
 目前只支持Java和Python，其中：
 
 - Java支持：Log4j(1.x/2.x) Logback
 - Python支持：原生日志系统
+
+其设计思路最早来源于[RobertStewart/log4mongo-java](https://github.com/RobertStewart/log4mongo-java)，后来本人在其基础上做了一版[ShinonomeLaboratory/log4mongo-java](https://github.com/ShinonomeLaboratory/log4mongo-java)。
+
+最早做这个的动机是希望使用MongoDB存储非结构化文档和TTL（过期删除）的特性做日志持久化。
 
 但是这个收集器存在：
 
