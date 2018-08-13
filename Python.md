@@ -50,7 +50,7 @@ Setting LofkaHandler by creating a json file which named:`lofka.json` in your wo
 
 ```json
 {
-  "target_url": "http://logger.example.com/lofka/service/push",
+  "target_url": "http://logger.example.com/",
   "app_name": "test"
 }
 ```
@@ -64,7 +64,7 @@ Setting the target to push logs by the field `target_url` and the application na
 Or you can set these parameters while initializing LofkaHandler:
 
 ```python
-handler = LofkaHandler(target_url='http://logger.example.com/lofka/service/push', app_name="test")
+handler = LofkaHandler(target_url='http://logger.example.com/', app_name="test")
 ```
 
 LofkaHandler会按照如下优先级加载配置：
