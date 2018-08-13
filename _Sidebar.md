@@ -27,6 +27,11 @@
 ##### 日志分析处理
 - [简介](/TsingJyujing/lofka/wiki/简介 "简介")
 
+##### 其他内容
+- [黑科技指南](/TsingJyujing/lofka/wiki/黑科技指南 "黑科技指南")
+- [开发路线图](/TsingJyujing/lofka/wiki/开发路线图 "开发路线图")
+- [开发备忘手册](/TsingJyujing/lofka/wiki/开发备忘手册 "开发备忘手册")
+
 
 ﹊﹊﹊﹊﹊﹊﹊﹊﹊﹊  
 **This wiki is created by [[amWiki](https://amwiki.org)]**
