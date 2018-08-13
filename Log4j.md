@@ -5,6 +5,7 @@
 ## （强烈推荐）利用lofka-util的HttpAppender
 必需引入`lofka-utils`：
 ```xml
+<!--请保证项目的Java版本大于等于7-->
 <dependency>
     <groupId>com.github.tsingjyujing</groupId>
     <artifactId>lofka-utils</artifactId>

@@ -3,6 +3,7 @@
 对于Log4j 2.x没有原生的解决方案，必需引入LofkaUtils库。
 
 ```xml
+<!--请保证项目的Java版本大于等于7-->
 <dependency>
     <groupId>com.github.tsingjyujing</groupId>
     <artifactId>lofka-utils</artifactId>
