@@ -10,6 +10,12 @@
 </dependency>
 ```
 
+如果你下载Lofka中出现异常或者有其它问题可以手动安装：
+
+```bash
+mvn clean install -pl lofka-utils -am
+```
+
 同时请保证你的项目使用JDK 1.7以上的版本。
 
 有如下几个参数会频繁的出现，下面不一定一一解释其意义：
