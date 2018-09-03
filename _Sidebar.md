@@ -13,6 +13,8 @@
         - [LogBack](/TsingJyujing/lofka/wiki/LogBack "LogBack")
         - [心跳包](/TsingJyujing/lofka/wiki/心跳包 "心跳包")
     - [Python](/TsingJyujing/lofka/wiki/Python "Python")
+    - **.Net**
+        - [Log4Net](/TsingJyujing/lofka/wiki/Log4Net "Log4Net")
     - [文本日志回收系统](/TsingJyujing/lofka/wiki/文本日志回收系统 "文本日志回收系统")
 - [如何查看实时日志](/TsingJyujing/lofka/wiki/如何查看实时日志 "如何查看实时日志")
 - [如何检索历史日志](/TsingJyujing/lofka/wiki/如何检索历史日志 "如何检索历史日志")
