@@ -12,10 +12,11 @@
         - [Log4j2](/TsingJyujing/lofka/wiki/Log4j2 "Log4j2")
         - [LogBack](/TsingJyujing/lofka/wiki/LogBack "LogBack")
         - [心跳包](/TsingJyujing/lofka/wiki/心跳包 "心跳包")
+- **C#**
     - [Python](/TsingJyujing/lofka/wiki/Python "Python")
     - [文本日志回收系统](/TsingJyujing/lofka/wiki/文本日志回收系统 "文本日志回收系统")
 - [如何查看实时日志](/TsingJyujing/lofka/wiki/如何查看实时日志 "如何查看实时日志")
-- [如何检索历史日志](/TsingJyujing/lofka/wiki/如何检索历史日志 "如何检索历史日志")
+- [如何检索历史日志](/TsingJyujing/lofka/wiki/如何检索历史日志 "如何检索历史日志
 - [最佳实践](/TsingJyujing/lofka/wiki/最佳实践 "最佳实践")
 
 ##### 二次开发指北
