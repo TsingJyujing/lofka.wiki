@@ -18,6 +18,11 @@
     - [文本日志回收系统](/TsingJyujing/lofka/wiki/文本日志回收系统 "文本日志回收系统")
 - [如何查看实时日志](/TsingJyujing/lofka/wiki/如何查看实时日志 "如何查看实时日志")
 - [如何检索历史日志](/TsingJyujing/lofka/wiki/如何检索历史日志 "如何检索历史日志")
+- **日志数据实时处理**
+    - [简介](/TsingJyujing/lofka/wiki/简介 "简介")
+    - [部署](/TsingJyujing/lofka/wiki/部署 "部署")
+    - [普通计算](/TsingJyujing/lofka/wiki/普通计算 "普通计算")
+    - [动态计算](/TsingJyujing/lofka/wiki/动态计算 "动态计算")
 - [最佳实践](/TsingJyujing/lofka/wiki/最佳实践 "最佳实践")
 
 ##### 二次开发指北
@@ -25,9 +30,6 @@
 - [其他MQ与其它Sink](/TsingJyujing/lofka/wiki/其他MQ与其它Sink "其他MQ与其它Sink")
 - [Http接口文档](/TsingJyujing/lofka/wiki/Http接口文档 "Http接口文档")
 - [LoggerJSON格式规范](/TsingJyujing/lofka/wiki/LoggerJSON格式规范 "LoggerJSON格式规范")
-
-##### 日志分析处理
-- [简介](/TsingJyujing/lofka/wiki/简介 "简介")
 
 ##### 其他内容
 - [黑科技指南](/TsingJyujing/lofka/wiki/黑科技指南 "黑科技指南")
