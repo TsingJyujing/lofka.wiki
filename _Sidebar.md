@@ -35,6 +35,7 @@
 - [黑科技指南](/TsingJyujing/lofka/wiki/黑科技指南 "黑科技指南")
 - [开发路线图](/TsingJyujing/lofka/wiki/开发路线图 "开发路线图")
 - [开发备忘手册](/TsingJyujing/lofka/wiki/开发备忘手册 "开发备忘手册")
+- [文本增量式聚类算法](/TsingJyujing/lofka/wiki/文本增量式聚类算法 "文本增量式聚类算法")
 
 
 ﹊﹊﹊﹊﹊﹊﹊﹊﹊﹊  
